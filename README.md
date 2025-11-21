@@ -8,7 +8,7 @@ Reports attached.
 - Anshuman Shukla
 - Aryan Saraf
 - Venkataraman Seshadri  
-**Advisor:** Mukund Kumar Menon
+- **Advisor:** Mukund Kumar Menon
 
 ## Qualification Report
 The full qualification write-up and supplementary notes are available in the `qualification/` directory.
