@@ -1,6 +1,6 @@
 # Cryptonite – CSAW ESC 2025 Winners (India region)
 
-**Team Cryptonite** secured **1st place** in the India region. 
+**Team Cryptonite - (Attack-Defense and Hardware Diagnostic (ADHD) Labs)** secured **1st place** in the India region. 
 Reports attached.
 
 ## Team
